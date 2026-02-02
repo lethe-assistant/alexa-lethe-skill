@@ -1,0 +1,76 @@
+{
+  "manifest": {
+    "apis": {
+      "custom": {
+        "endpoint": {
+          "uri": "arn:aws:lambda:us-east-1:XXXXXXXXXXXX:function:alexa-lethe-skill"
+        },
+        "interfaces": []
+      }
+    },
+    "manifestVersion": "1.0",
+    "permissions": [],
+    "privacyAndCompliance": {
+      "allowsPurchases": false,
+      "locales": {
+        "en-GB": {
+          "privacyPolicyUrl": ""
+        },
+        "en-US": {
+          "privacyPolicyUrl": ""
+        }
+      },
+      "containsAds": false,
+      "isExportCompliant": true,
+      "isChildDirected": false,
+      "usesPersonalInfo": false
+    },
+    "publishingInformation": {
+      "locales": {
+        "en-GB": {
+          "summary": "Voice interface to Lethe, your AI executive assistant",
+          "examplePhrases": [
+            "Alexa, ask Lethe what's on my calendar",
+            "Alexa, tell Lethe to check my email",
+            "Alexa, open Lethe"
+          ],
+          "keywords": [
+            "assistant",
+            "AI",
+            "productivity",
+            "personal assistant"
+          ],
+          "name": "Lethe Assistant",
+          "description": "Lethe is your AI executive assistant. Ask questions, get reminders, check your schedule, and more - all by voice.",
+          "smallIconUri": "https://raw.githubusercontent.com/lethe-assistant/alexa-lethe-skill/main/skill-package/assets/icon-108.png",
+          "largeIconUri": "https://raw.githubusercontent.com/lethe-assistant/alexa-lethe-skill/main/skill-package/assets/icon-512.png"
+        },
+        "en-US": {
+          "summary": "Voice interface to Lethe, your AI executive assistant",
+          "examplePhrases": [
+            "Alexa, ask Lethe what's on my calendar",
+            "Alexa, tell Lethe to check my email",
+            "Alexa, open Lethe"
+          ],
+          "keywords": [
+            "assistant",
+            "AI",
+            "productivity",
+            "personal assistant"
+          ],
+          "name": "Lethe Assistant",
+          "description": "Lethe is your AI executive assistant. Ask questions, get reminders, check your schedule, and more - all by voice.",
+          "smallIconUri": "https://raw.githubusercontent.com/lethe-assistant/alexa-lethe-skill/main/skill-package/assets/icon-108.png",
+          "largeIconUri": "https://raw.githubusercontent.com/lethe-assistant/alexa-lethe-skill/main/skill-package/assets/icon-512.png"
+        }
+      },
+      "isAvailableWorldwide": false,
+      "testingInstructions": "This is a personal skill for the developer's use.",
+      "category": "PRODUCTIVITY",
+      "distributionCountries": [
+        "GB",
+        "US"
+      ]
+    }
+  }
+}

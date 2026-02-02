@@ -1,0 +1,8 @@
+# Core dependencies for Alexa Lambda
+# Note: urllib is part of Python stdlib, no external deps needed for basic version
+
+# Optional: ASK SDK for more advanced features
+# ask-sdk-core>=1.19.0
+
+# For local testing
+pytest>=7.0.0
